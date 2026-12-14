@@ -1,5 +1,5 @@
 <a id="top"></a>
-<p align="center"><img src="assets/profile-hero.svg" alt="Momen Almohtaseb — full-stack software engineer. Selected builds: ACT ODR, VocTap, Lexxi, Manage Engine, Techno ERP, Leader Perfumes" width="1100"></p>
+<p align="center"><img src="assets/profile-hero.svg" alt="Momen Almohtaseb — full-stack software engineer. Selected builds: ACT ODR, VocTap, Lexxi, Manage Engine, Techno ERP, Leader Perfumes, Sanad" width="1100"></p>
 
 <p align="center">
   <a href="https://solstudio.me"><img src="https://img.shields.io/badge/Portfolio-solstudio.me-111?style=for-the-badge" alt="Portfolio"></a>
@@ -7,7 +7,7 @@
   <a href="mailto:mmuhtsb@gmail.com"><img src="https://img.shields.io/badge/Email-mmuhtsb%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I build web products end to end: the interface people use, the API and database behind it, and the tests and deployment that keep it running. Most of my work is bilingual (Arabic RTL and English) and goes to real users. The six projects below are in production, in a live demo, or built for a client or team. Their source code is private, so this page shows screenshots and explains what I built.
+I build web products end to end: the interface people use, the API and database behind it, and the tests and deployment that keep it running. Most of my work is bilingual (Arabic RTL and English) and goes to real users. The seven projects below are in production, in a live demo, or built for a client or team. Their source code is private, so this page shows screenshots and explains what I built.
 
 <table>
 <tr>
@@ -20,6 +20,11 @@ I build web products end to end: the interface people use, the API and database 
 <td width="33%" valign="top"><a href="#techno-erp"><img src="assets/projects/techno-erp/cover.jpg" alt="Techno ERP"></a><br><b>05 · Techno ERP</b><br><sub>A live ERP for a workforce of 550+ employees</sub></td>
 <td width="33%" valign="top"><a href="#perfumes"><img src="assets/projects/perfume-store/cover.jpg" alt="Leader Perfumes"></a><br><b>06 · Leader Perfumes</b><br><sub>An Arabic perfume storefront with an operations dashboard</sub></td>
 </tr>
+<tr>
+<td width="33%" valign="top"><a href="#sanad"><img src="assets/projects/sanad/cover.jpg" alt="Sanad"></a><br><b>07 · Sanad</b><br><sub>Windows desktop software for gold and jewelry shops, in Arabic</sub></td>
+<td width="33%" valign="top"></td>
+<td width="33%" valign="top"></td>
+</tr>
 </table>
 
 <a id="act"></a>
@@ -29,6 +34,10 @@ I build web products end to end: the interface people use, the API and database 
 Full-Stack Engineer · paid contract with ACT · Jun – Nov 2026 · live with real users · client source is private
 
 <a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/cover.jpg"><img src="assets/projects/act/cover.jpg" alt="ACT ODR — online dispute resolution and mediator training cover"></a>
+
+### 🎬 The 35-second film
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/act-film.mp4"><img src="assets/media/act-film.jpg" alt="Play the 35-second ACT ODR film" width="100%"></a>
 
 ### ⭐ The strongest part: the Mediation Room
 
@@ -122,16 +131,25 @@ ODR by ACT is a bilingual (Arabic RTL / English) platform for ACT, a Palestinian
 
 <a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/cover.jpg"><img src="assets/projects/voctap/cover.jpg" alt="VocTap — learn English from what you watch cover"></a>
 
+### 🎬 The 58-second film
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/voctap-film.mp4"><img src="assets/media/voctap-film.jpg" alt="Play the 58-second VocTap film" width="100%"></a>
+
 ### ⭐ The strongest part: tap a word, get its meaning in this sentence
 
 <a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/voctap-lookup.mp4"><img src="assets/media/voctap-lookup.gif" alt="VocTap on a TED talk about learning languages. Tap &quot;phrasebook&quot; and it explains the word in this sentence, in Arabic, with a definition and pictures. Tap &quot;mind&quot; and it recognises the phrase &quot;doesn't mind&quot; and explains that instead." width="100%"></a><br><sub>VocTap on a TED talk about learning languages. Tap "phrasebook" and it explains the word in this sentence, in Arabic, with a definition and pictures. Tap "mind" and it recognises the phrase "doesn't mind" and explains that instead.</sub><br><sub><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/voctap-lookup.mp4"><b>▶ Watch it in full quality (MP4)</b></a></sub>
+
+### Then practise it
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/voctap-film.mp4"><img src="assets/media/voctap-practice.gif" alt="The same TED talk in the learning studio: type along with the speaker, write a line from dictation (a typo is flagged as you type), rebuild a sentence from word tiles, then the daily review card." width="100%"></a><br><sub>The same TED talk in the learning studio: type along with the speaker, write a line from dictation (a typo is flagged as you type), rebuild a sentence from word tiles, then the daily review card.</sub><br><sub><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/voctap-film.mp4"><b>▶ Watch it in full quality (MP4)</b></a></sub>
 
 VocTap is a Chrome extension with a learner dashboard. Tap any word or phrase in a YouTube, Netflix or Udemy subtitle, or select it on a web page, and VocTap explains what it means in that sentence, in Arabic or English. It saves the word with its context, and spaced-repetition practice brings it back before you forget it. My co-founder and I built and run it together.
 
 **What I built**
 
 - **Chrome extension:** subtitle and web-page lookup, a context-aware explanation panel, saving words, and pronunciation.
-- **Learner dashboard:** dictionary, study mode, progress analytics, and practice using spaced repetition.
+- **Learning studio:** turns any video into exercises, line by line: watch, repeat aloud, type along, dictation, word bank and meaning, with speed and accuracy scoring.
+- **Learner dashboard:** a daily three-minute review, dictionary, study mode, progress analytics, and spaced repetition.
 - **Backend and billing:** APIs on Cloudflare Workers with a D1 database, an admin console, and subscription billing through Paddle.
 - **Website:** bilingual Arabic/English marketing site with SEO landing pages, pricing and legal pages.
 
@@ -139,19 +157,19 @@ VocTap is a Chrome extension with a learner dashboard. Tap any word or phrase in
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/21-lookup-context.jpg"><img src="assets/projects/voctap/21-lookup-context.jpg" alt="Lookup context"></a><br><sub>Lookup context</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/24-lookup-phrase-context.jpg"><img src="assets/projects/voctap/24-lookup-phrase-context.jpg" alt="Lookup phrase context"></a><br><sub>Lookup phrase context</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/23-lookup-images.jpg"><img src="assets/projects/voctap/23-lookup-images.jpg" alt="Lookup images"></a><br><sub>Lookup images</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/25-practice-type-along.jpg"><img src="assets/projects/voctap/25-practice-type-along.jpg" alt="Practice type along"></a><br><sub>Practice type along</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/26-practice-dictation.jpg"><img src="assets/projects/voctap/26-practice-dictation.jpg" alt="Practice dictation"></a><br><sub>Practice dictation</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/27-practice-word-bank.jpg"><img src="assets/projects/voctap/27-practice-word-bank.jpg" alt="Practice word bank"></a><br><sub>Practice word bank</sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/28-today-review.jpg"><img src="assets/projects/voctap/28-today-review.jpg" alt="Today review"></a><br><sub>Today review</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/24-lookup-phrase-context.jpg"><img src="assets/projects/voctap/24-lookup-phrase-context.jpg" alt="Lookup phrase context"></a><br><sub>Lookup phrase context</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/01-landing-ar.jpg"><img src="assets/projects/voctap/01-landing-ar.jpg" alt="Landing (Arabic)"></a><br><sub>Landing (Arabic)</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/14-dashboard-progress.jpg"><img src="assets/projects/voctap/14-dashboard-progress.jpg" alt="Dashboard progress"></a><br><sub>Dashboard progress</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/15-dictionary-study-mode.jpg"><img src="assets/projects/voctap/15-dictionary-study-mode.jpg" alt="Dictionary study mode"></a><br><sub>Dictionary study mode</sub></td>
 </tr>
 </table>
 
 <details>
-<summary><b>More VocTap screens (14)</b></summary>
+<summary><b>More VocTap screens (18)</b></summary>
 <br>
 
 <table>
@@ -176,14 +194,20 @@ VocTap is a Chrome extension with a learner dashboard. Tap any word or phrase in
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/13-practice-review-card.jpg"><img src="assets/projects/voctap/13-practice-review-card.jpg" alt="Practice review card"></a><br><sub>Practice review card</sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/14-dashboard-progress.jpg"><img src="assets/projects/voctap/14-dashboard-progress.jpg" alt="Dashboard progress"></a><br><sub>Dashboard progress</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/15-dictionary-study-mode.jpg"><img src="assets/projects/voctap/15-dictionary-study-mode.jpg" alt="Dictionary study mode"></a><br><sub>Dictionary study mode</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/16-word-study-detail.jpg"><img src="assets/projects/voctap/16-word-study-detail.jpg" alt="Word study detail"></a><br><sub>Word study detail</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/21-lookup-context.jpg"><img src="assets/projects/voctap/21-lookup-context.jpg" alt="Lookup context"></a><br><sub>Lookup context</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/22-lookup-definition.jpg"><img src="assets/projects/voctap/22-lookup-definition.jpg" alt="Lookup definition"></a><br><sub>Lookup definition</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/23-lookup-images.jpg"><img src="assets/projects/voctap/23-lookup-images.jpg" alt="Lookup images"></a><br><sub>Lookup images</sub></td>
 </tr>
 </table>
 
 </details>
 
-<sub>The video is a public TED talk on YouTube. VocTap adds the subtitles, the transcript panel and the word panel on top of it.</sub>
+<sub>The video is a public TED talk on YouTube. VocTap adds the subtitles, the transcript panel, the word panel and the practice modes on top of it.</sub>
 
 <p align="right"><a href="#top">↑ back to top</a></p>
 
@@ -194,6 +218,10 @@ VocTap is a Chrome extension with a learner dashboard. Tap any word or phrase in
 [Live demo](https://lexxi.vercel.app) · Full-Stack & AI Intern at Lexxi · source is private
 
 <a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/cover.jpg"><img src="assets/projects/lexxi/cover.jpg" alt="Lexxi — speak, and Lexxi writes the note cover"></a>
+
+### 🎬 The 33-second film
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/lexxi-film.mp4"><img src="assets/media/lexxi-film.jpg" alt="Play the 33-second Lexxi film" width="100%"></a>
 
 ### ⭐ The strongest part: every sentence can be checked
 
@@ -259,6 +287,10 @@ Lexxi records or uploads a doctor–patient consultation in Arabic or English, t
 Full-Stack Software Engineer · team product (also called Sanad Engine) · [sanad.f9.sa](https://sanad.f9.sa/) · team source is private
 
 <a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/cover.jpg"><img src="assets/projects/manage-engine/cover.jpg" alt="Manage Engine — endpoint and IT-operations management cover"></a>
+
+### 🎬 The 33-second film
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/manage-engine-film.mp4"><img src="assets/media/manage-engine-film.jpg" alt="Play the 33-second Manage Engine film" width="100%"></a>
 
 ### ⭐ The strongest part: remote shell and remote screen, built from scratch
 
@@ -431,6 +463,59 @@ An Arabic-first perfume store: browse by brand, category or collection, search a
 </table>
 
 </details>
+
+<p align="right"><a href="#top">↑ back to top</a></p>
+
+<a id="sanad"></a>
+
+## Sanad — software for gold and jewelry shops
+
+Built end to end · Windows desktop app with a licensing dashboard · source is private
+
+<a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sanad/cover.jpg"><img src="assets/projects/sanad/cover.jpg" alt="Sanad — software for gold and jewelry shops cover"></a>
+
+### ⭐ The strongest part: a full sale, from scan to printed invoice
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/sanad-invoice.mp4"><img src="assets/media/sanad-invoice.gif" alt="Items are scanned in and the totals update, old gold is taken as part payment, the rest is split between cash and card, and the saved invoice prints with a paid stamp." width="100%"></a><br><sub>Items are scanned in and the totals update, old gold is taken as part payment, the rest is split between cash and card, and the saved invoice prints with a paid stamp.</sub><br><sub><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/sanad-invoice.mp4"><b>▶ Watch it in full quality (MP4)</b></a></sub>
+
+An Arabic desktop system for gold and jewelry shops. Every sale, purchase and payment is karat-aware: weights convert to a common fineness, gold and cash balances are kept side by side, and old gold can be taken in as payment. Around the invoice sit stocktaking by barcode and RFID, account ledgers, daily gold prices, printed reports and add-on plugins.
+
+**What I built**
+
+- **Sales invoices:** items scanned in by barcode, karat, weight and workmanship per line, old-gold exchange, split cash and card payments, and running gold and cash balances.
+- **Stock:** a stocktake screen that reads barcodes and RFID tags and shows what is still unread.
+- **Accounts and reports:** customer ledgers in both weight and money, a reports hub, and print-ready A4 reports.
+- **Delivery:** the Sanad rebrand and Arabic interface, a Windows installer, plugin licensing and a web dashboard for licences and releases.
+
+<img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#"> <img src="https://img.shields.io/badge/.NET%20Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET Framework"> <img src="https://img.shields.io/badge/WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="WPF"> <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"> <img src="https://img.shields.io/badge/Entity%20Framework-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework"> <img src="https://img.shields.io/badge/WiX-3C3C3C?style=flat-square" alt="WiX"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase">
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sanad/02-sales-invoice.jpg"><img src="assets/projects/sanad/02-sales-invoice.jpg" alt="Sales invoice"></a><br><sub>Sales invoice</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sanad/01-dashboard.jpg"><img src="assets/projects/sanad/01-dashboard.jpg" alt="Dashboard"></a><br><sub>Dashboard</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sanad/03-barcode-inventory.jpg"><img src="assets/projects/sanad/03-barcode-inventory.jpg" alt="Barcode inventory"></a><br><sub>Barcode inventory</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sanad/04-account-ledger.jpg"><img src="assets/projects/sanad/04-account-ledger.jpg" alt="Account ledger"></a><br><sub>Account ledger</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sanad/07-printed-report.jpg"><img src="assets/projects/sanad/07-printed-report.jpg" alt="Printed report"></a><br><sub>Printed report</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sanad/05-day-prices.jpg"><img src="assets/projects/sanad/05-day-prices.jpg" alt="Day prices"></a><br><sub>Day prices</sub></td>
+</tr>
+</table>
+
+<details>
+<summary><b>More Sanad screens (2)</b></summary>
+<br>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sanad/06-reports-hub.jpg"><img src="assets/projects/sanad/06-reports-hub.jpg" alt="Reports hub"></a><br><sub>Reports hub</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sanad/08-plugins-backup.jpg"><img src="assets/projects/sanad/08-plugins-backup.jpg" alt="Plugins backup"></a><br><sub>Plugins backup</sub></td>
+</tr>
+</table>
+
+</details>
+
+<sub>Sanad is a Windows desktop app, so these screens are recreations in its real design (layouts, colours, fonts and icons from the app) with fictional sample data: no real customers, prices or shops. Amounts are in dinars.</sub>
 
 <p align="right"><a href="#top">↑ back to top</a></p>
 
