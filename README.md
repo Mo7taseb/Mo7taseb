@@ -260,6 +260,12 @@ Full-Stack Software Engineer · team product (also called Sanad Engine) · [sana
 
 <a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/cover.jpg"><img src="assets/projects/manage-engine/cover.jpg" alt="Manage Engine — endpoint and IT-operations management cover"></a>
 
+### ⭐ The strongest part: remote shell and remote screen, built from scratch
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/me-remote-shell.mp4"><img src="assets/media/me-remote-shell.gif" alt="A live PowerShell session on a server, opened from the browser: commands run on the device and the output streams back line by line." width="100%"></a><br><sub>A live PowerShell session on a server, opened from the browser: commands run on the device and the output streams back line by line.</sub><br><sub><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/me-remote-shell.mp4"><b>▶ Watch it in full quality (MP4)</b></a></sub>
+
+<a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/11-remote-screen.jpg"><img src="assets/projects/manage-engine/11-remote-screen.jpg" alt="Remote screen session" width="100%"></a><br><sub>Remote screen: live view and control of a Windows laptop from the console.</sub>
+
 A self-hosted platform that brings device discovery, agent deployment, remote access, software deployment, patching and IT workflows into one console. I work on it as part of the engineering team. It is a team product, not a solo project.
 
 **What I built**
@@ -272,12 +278,47 @@ A self-hosted platform that brings device discovery, agent deployment, remote ac
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/01-dashboard-anonymized.png"><img src="assets/projects/manage-engine/01-dashboard-anonymized.png" alt="Dashboard anonymized"></a><br><sub>Dashboard anonymized</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/02-software-library.png"><img src="assets/projects/manage-engine/02-software-library.png" alt="Software library"></a><br><sub>Software library</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/03-dashboard.jpg"><img src="assets/projects/manage-engine/03-dashboard.jpg" alt="Dashboard"></a><br><sub>Dashboard</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/13-agent-deployment.jpg"><img src="assets/projects/manage-engine/13-agent-deployment.jpg" alt="Agent deployment"></a><br><sub>Agent deployment</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/14-patch-deployment.jpg"><img src="assets/projects/manage-engine/14-patch-deployment.jpg" alt="Patch deployment"></a><br><sub>Patch deployment</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/07-device-detail.jpg"><img src="assets/projects/manage-engine/07-device-detail.jpg" alt="Device detail"></a><br><sub>Device detail</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/08-device-live-performance.jpg"><img src="assets/projects/manage-engine/08-device-live-performance.jpg" alt="Device live performance"></a><br><sub>Device live performance</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/18-roles-rbac.jpg"><img src="assets/projects/manage-engine/18-roles-rbac.jpg" alt="Roles RBAC"></a><br><sub>Roles RBAC</sub></td>
 </tr>
 </table>
 
-<sub>Development preview. Device names are anonymized and no customer data is shown.</sub>
+<details>
+<summary><b>More Manage Engine screens (12)</b></summary>
+<br>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/01-dashboard-anonymized.png"><img src="assets/projects/manage-engine/01-dashboard-anonymized.png" alt="Dashboard anonymized"></a><br><sub>Dashboard anonymized</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/02-software-library.png"><img src="assets/projects/manage-engine/02-software-library.png" alt="Software library"></a><br><sub>Software library</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/04-dashboard-attention.jpg"><img src="assets/projects/manage-engine/04-dashboard-attention.jpg" alt="Dashboard attention"></a><br><sub>Dashboard attention</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/05-devices.jpg"><img src="assets/projects/manage-engine/05-devices.jpg" alt="Devices"></a><br><sub>Devices</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/06-devices-approvals.jpg"><img src="assets/projects/manage-engine/06-devices-approvals.jpg" alt="Devices approvals"></a><br><sub>Devices approvals</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/09-remote-shell.jpg"><img src="assets/projects/manage-engine/09-remote-shell.jpg" alt="Remote shell"></a><br><sub>Remote shell</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/10-remote-shell-run-as.jpg"><img src="assets/projects/manage-engine/10-remote-shell-run-as.jpg" alt="Remote shell run as"></a><br><sub>Remote shell run as</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/11-remote-screen.jpg"><img src="assets/projects/manage-engine/11-remote-screen.jpg" alt="Remote screen"></a><br><sub>Remote screen</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/12-ad-discovery.jpg"><img src="assets/projects/manage-engine/12-ad-discovery.jpg" alt="AD discovery"></a><br><sub>AD discovery</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/15-patch-dashboard.jpg"><img src="assets/projects/manage-engine/15-patch-dashboard.jpg" alt="Patch dashboard"></a><br><sub>Patch dashboard</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/16-audit-log.jpg"><img src="assets/projects/manage-engine/16-audit-log.jpg" alt="Audit log"></a><br><sub>Audit log</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/17-users.jpg"><img src="assets/projects/manage-engine/17-users.jpg" alt="Users"></a><br><sub>Users</sub></td>
+</tr>
+</table>
+
+</details>
+
+<sub>Screens from the real console running locally, with a fictional company and devices served as sample data (no customer data). The two "anonymized" screens are from an earlier development preview.</sub>
 
 <p align="right"><a href="#top">↑ back to top</a></p>
 
@@ -288,6 +329,10 @@ A self-hosted platform that brings device discovery, agent deployment, remote ac
 Full-Stack Engineer · one of three core engineers · [techno-erp.com](https://www.techno-erp.com/) · client source is private
 
 <a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/techno-erp/cover.jpg"><img src="assets/projects/techno-erp/cover.jpg" alt="Techno ERP — operations at workforce scale cover"></a>
+
+### ⭐ The strongest part: attendance that only counts on site
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/erp-gps-attendance.mp4"><img src="assets/media/erp-gps-attendance.gif" alt="Each project has a site and a radius. Workers check in from their phones, and a check-in counts only when it comes from inside the radius. A check-in from 412 m away is rejected and shown on the map." width="100%"></a><br><sub>Each project has a site and a radius. Workers check in from their phones, and a check-in counts only when it comes from inside the radius. A check-in from 412 m away is rejected and shown on the map.</sub><br><sub><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/erp-gps-attendance.mp4"><b>▶ Watch it in full quality (MP4)</b></a></sub>
 
 A live, multi-tenant ERP that runs HR, projects, payroll, accounting, CRM and inventory for a Saudi business with a workforce of 550+ employees. Three of us built it from the ground up, and I worked end to end on key modules, not only the interface.
 
@@ -301,12 +346,32 @@ A live, multi-tenant ERP that runs HR, projects, payroll, accounting, CRM and in
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/techno-erp/01-dashboard-sanitized.png"><img src="assets/projects/techno-erp/01-dashboard-sanitized.png" alt="Dashboard sanitized"></a><br><sub>Dashboard sanitized</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/techno-erp/04-gps-attendance-radius.jpg"><img src="assets/projects/techno-erp/04-gps-attendance-radius.jpg" alt="GPS attendance radius"></a><br><sub>GPS attendance radius</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/techno-erp/03-dashboard.jpg"><img src="assets/projects/techno-erp/03-dashboard.jpg" alt="Dashboard"></a><br><sub>Dashboard</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/techno-erp/05-payroll-run.jpg"><img src="assets/projects/techno-erp/05-payroll-run.jpg" alt="Payroll run"></a><br><sub>Payroll run</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/techno-erp/06-approvals.jpg"><img src="assets/projects/techno-erp/06-approvals.jpg" alt="Approvals"></a><br><sub>Approvals</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/techno-erp/07-permissions-and-sessions.jpg"><img src="assets/projects/techno-erp/07-permissions-and-sessions.jpg" alt="Permissions and sessions"></a><br><sub>Permissions and sessions</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/techno-erp/02-attendance-analytics-sanitized.png"><img src="assets/projects/techno-erp/02-attendance-analytics-sanitized.png" alt="Attendance analytics sanitized"></a><br><sub>Attendance analytics sanitized</sub></td>
 </tr>
 </table>
 
-<sub>Illustrative, privacy-sanitized previews based on the live interface. Account identifiers and operational figures are removed.</sub>
+<a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/techno-erp/phones.jpg"><img src="assets/projects/techno-erp/phones.jpg" alt="Techno ERP on mobile" width="100%"></a>
+
+<details>
+<summary><b>More Techno ERP screens (1)</b></summary>
+<br>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/techno-erp/01-dashboard-sanitized.png"><img src="assets/projects/techno-erp/01-dashboard-sanitized.png" alt="Dashboard sanitized"></a><br><sub>Dashboard sanitized</sub></td>
+</tr>
+</table>
+
+</details>
+
+<sub>The two "sanitized" screens come from the live system with identifiers and figures removed. The other screens are illustrative recreations in the same design with fictional sample data: no real employees, salaries or sites. Satellite imagery © Esri.</sub>
 
 <p align="right"><a href="#top">↑ back to top</a></p>
 
