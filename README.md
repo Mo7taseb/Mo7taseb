@@ -30,12 +30,18 @@ Full-Stack Engineer · paid contract with ACT · Jun – Nov 2026 · live with r
 
 <a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/cover.jpg"><img src="assets/projects/act/cover.jpg" alt="ACT ODR — online dispute resolution and mediator training cover"></a>
 
+### ⭐ The strongest part: the Mediation Room
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/act-mediation-room.mp4"><img src="assets/media/act-mediation-room.gif" alt="A live session from the &quot;apartment deposit&quot; training case: Sara (the tenant) and Abu Khaled (the landlord) react, the learner reads the room and picks what the mediator says next." width="100%"></a><br><sub>A live session from the "apartment deposit" training case: Sara (the tenant) and Abu Khaled (the landlord) react, the learner reads the room and picks what the mediator says next.</sub><br><sub><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/act-mediation-room.mp4"><b>▶ Watch it in full quality (MP4)</b></a></sub>
+
+<table><tr><td width="50%" valign="top"><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/act-case-file.gif"><img src="assets/media/act-case-file.gif" alt="Before the session: the case file, with the lease, the move-in photos and the other evidence." width="100%"></a><br><sub>Before the session: the case file, with the lease, the move-in photos and the other evidence.</sub></td><td width="50%" valign="top"><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/act-course-builder.mp4"><img src="assets/media/act-course-builder.gif" alt="The course builder: a trainer creates a course, adds a unit and imports a Mediation Room scenario." width="100%"></a><br><sub>The course builder: a trainer creates a course, adds a unit and imports a Mediation Room scenario.</sub><br><sub><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/act-course-builder.mp4"><b>▶ Watch it in full quality (MP4)</b></a></sub></td></tr></table>
+
 ODR by ACT is a bilingual (Arabic RTL / English) platform for ACT, a Palestinian non-governmental organisation in Beit Hanina, Jerusalem that works in mediation and arbitration. People can open a dispute and follow it, and trainees can take mediation and arbitration courses. The courses include quizzes, assignments and certificates, plus a **Mediation Room**: a simulated live session where the learner plays the mediator, reads how each party reacts, and picks what to say next. I wrote most of the code.
 
 **What I built**
 
 - **Learning platform:** course builder, lessons, quizzes, assignments, grading queue, attendance, calendar and meetings, PDF certificates and progress reports.
-- **Mediation Room simulator:** scenario-driven sessions with timed choices, a tension meter, the parties' reactions, and a review of the learner's choices afterwards.
+- **Mediation Room simulator:** illustrated parties whose mood changes as the session goes, a case file with evidence to review first, a tension meter, "read the room" body-language hints, timed choices, a coach who explains each choice, and a review afterwards.
 - **Case management:** practice and real cases, case requests, mediator assignment, messaging, e-signed agreements and signed outcome documents.
 - **Administration and security:** roles and invitations, an audit log, two-step sign-in for staff, antiforgery protection on every write, and HttpOnly cookie sessions.
 - **Quality:** backend integration tests, an authorization matrix, and fuzz, load and browser suites that run against the full platform.
@@ -44,40 +50,45 @@ ODR by ACT is a bilingual (Arabic RTL / English) platform for ACT, a Palestinian
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/01-landing-ar.jpg"><img src="assets/projects/act/01-landing-ar.jpg" alt="Landing (Arabic)"></a><br><sub>Landing (Arabic)</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/02-landing-en.jpg"><img src="assets/projects/act/02-landing-en.jpg" alt="Landing (English)"></a><br><sub>Landing (English)</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/13-mediation-room-briefing.jpg"><img src="assets/projects/act/13-mediation-room-briefing.jpg" alt="Mediation room briefing"></a><br><sub>Mediation room briefing</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/16b-mediation-room-parties.jpg"><img src="assets/projects/act/16b-mediation-room-parties.jpg" alt="Mediation room parties"></a><br><sub>Mediation room parties</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/16c-mediation-room-read-the-room.jpg"><img src="assets/projects/act/16c-mediation-room-read-the-room.jpg" alt="Mediation room read the room"></a><br><sub>Mediation room read the room</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/16d-mediation-room-coach.jpg"><img src="assets/projects/act/16d-mediation-room-coach.jpg" alt="Mediation room coach"></a><br><sub>Mediation room coach</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/15-mediation-room-choices.jpg"><img src="assets/projects/act/15-mediation-room-choices.jpg" alt="Mediation room choices"></a><br><sub>Mediation room choices</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/16-mediation-room-response.jpg"><img src="assets/projects/act/16-mediation-room-response.jpg" alt="Mediation room response"></a><br><sub>Mediation room response</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/06-learner-dashboard.jpg"><img src="assets/projects/act/06-learner-dashboard.jpg" alt="Learner dashboard"></a><br><sub>Learner dashboard</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/15-mediation-room-case-file.jpg"><img src="assets/projects/act/15-mediation-room-case-file.jpg" alt="Mediation room case file"></a><br><sub>Mediation room case file</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/22b-course-builder-cover.jpg"><img src="assets/projects/act/22b-course-builder-cover.jpg" alt="Course builder cover"></a><br><sub>Course builder cover</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/01-landing-ar.jpg"><img src="assets/projects/act/01-landing-ar.jpg" alt="Landing (Arabic)"></a><br><sub>Landing (Arabic)</sub></td>
 </tr>
 </table>
 
 <details>
-<summary><b>More ACT ODR screens (20)</b></summary>
+<summary><b>More ACT ODR screens (24)</b></summary>
 <br>
 
 <table>
 <tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/02-landing-en.jpg"><img src="assets/projects/act/02-landing-en.jpg" alt="Landing (English)"></a><br><sub>Landing (English)</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/03-mediators.jpg"><img src="assets/projects/act/03-mediators.jpg" alt="Mediators"></a><br><sub>Mediators</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/04-start-a-dispute.jpg"><img src="assets/projects/act/04-start-a-dispute.jpg" alt="Start a dispute"></a><br><sub>Start a dispute</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/05-sign-in.jpg"><img src="assets/projects/act/05-sign-in.jpg" alt="Sign in"></a><br><sub>Sign in</sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/05-sign-in.jpg"><img src="assets/projects/act/05-sign-in.jpg" alt="Sign in"></a><br><sub>Sign in</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/06-learner-dashboard.jpg"><img src="assets/projects/act/06-learner-dashboard.jpg" alt="Learner dashboard"></a><br><sub>Learner dashboard</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/07-course-progress.jpg"><img src="assets/projects/act/07-course-progress.jpg" alt="Course progress"></a><br><sub>Course progress</sub></td>
+</tr>
+<tr>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/08-certificates.jpg"><img src="assets/projects/act/08-certificates.jpg" alt="Certificates"></a><br><sub>Certificates</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/09-course-catalogue.jpg"><img src="assets/projects/act/09-course-catalogue.jpg" alt="Course catalogue"></a><br><sub>Course catalogue</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/10-training-cases.jpg"><img src="assets/projects/act/10-training-cases.jpg" alt="Training cases"></a><br><sub>Training cases</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/10-training-cases.jpg"><img src="assets/projects/act/10-training-cases.jpg" alt="Training cases"></a><br><sub>Training cases</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/11-calendar.jpg"><img src="assets/projects/act/11-calendar.jpg" alt="Calendar"></a><br><sub>Calendar</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/12-learner-dashboard-en.jpg"><img src="assets/projects/act/12-learner-dashboard-en.jpg" alt="Learner dashboard (English)"></a><br><sub>Learner dashboard (English)</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/13-mediation-room-join.jpg"><img src="assets/projects/act/13-mediation-room-join.jpg" alt="Mediation room join"></a><br><sub>Mediation room join</sub></td>
 </tr>
 <tr>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/14-mediation-room-live.jpg"><img src="assets/projects/act/14-mediation-room-live.jpg" alt="Mediation room live"></a><br><sub>Mediation room live</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/16b-mediation-room-next-turn.jpg"><img src="assets/projects/act/16b-mediation-room-next-turn.jpg" alt="Mediation room next turn"></a><br><sub>Mediation room next turn</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/14-mediation-room-intro.jpg"><img src="assets/projects/act/14-mediation-room-intro.jpg" alt="Mediation room intro"></a><br><sub>Mediation room intro</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/16-mediation-room-evidence.jpg"><img src="assets/projects/act/16-mediation-room-evidence.jpg" alt="Mediation room evidence"></a><br><sub>Mediation room evidence</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/17-admin-dashboard.jpg"><img src="assets/projects/act/17-admin-dashboard.jpg" alt="Admin dashboard"></a><br><sub>Admin dashboard</sub></td>
 </tr>
 <tr>
@@ -88,9 +99,10 @@ ODR by ACT is a bilingual (Arabic RTL / English) platform for ACT, a Palestinian
 <tr>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/21-security-settings.jpg"><img src="assets/projects/act/21-security-settings.jpg" alt="Security settings"></a><br><sub>Security settings</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/22-course-builder.jpg"><img src="assets/projects/act/22-course-builder.jpg" alt="Course builder"></a><br><sub>Course builder</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/23-trainer-dashboard.jpg"><img src="assets/projects/act/23-trainer-dashboard.jpg" alt="Trainer dashboard"></a><br><sub>Trainer dashboard</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/22c-course-builder-content.jpg"><img src="assets/projects/act/22c-course-builder-content.jpg" alt="Course builder content"></a><br><sub>Course builder content</sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/23-trainer-dashboard.jpg"><img src="assets/projects/act/23-trainer-dashboard.jpg" alt="Trainer dashboard"></a><br><sub>Trainer dashboard</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/24-grading.jpg"><img src="assets/projects/act/24-grading.jpg" alt="Grading"></a><br><sub>Grading</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/act/25-reports.jpg"><img src="assets/projects/act/25-reports.jpg" alt="Reports"></a><br><sub>Reports</sub></td>
 </tr>
@@ -110,6 +122,10 @@ ODR by ACT is a bilingual (Arabic RTL / English) platform for ACT, a Palestinian
 
 <a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/cover.jpg"><img src="assets/projects/voctap/cover.jpg" alt="VocTap — learn English from what you watch cover"></a>
 
+### ⭐ The strongest part: tap a word, get its meaning in this sentence
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/voctap-lookup.mp4"><img src="assets/media/voctap-lookup.gif" alt="VocTap on a TED talk about learning languages. Tap &quot;phrasebook&quot; and it explains the word in this sentence, in Arabic, with a definition and pictures. Tap &quot;mind&quot; and it recognises the phrase &quot;doesn't mind&quot; and explains that instead." width="100%"></a><br><sub>VocTap on a TED talk about learning languages. Tap "phrasebook" and it explains the word in this sentence, in Arabic, with a definition and pictures. Tap "mind" and it recognises the phrase "doesn't mind" and explains that instead.</sub><br><sub><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/voctap-lookup.mp4"><b>▶ Watch it in full quality (MP4)</b></a></sub>
+
 VocTap is a Chrome extension with a learner dashboard. Tap any word or phrase in a YouTube, Netflix or Udemy subtitle, or select it on a web page, and VocTap explains what it means in that sentence, in Arabic or English. It saves the word with its context, and spaced-repetition practice brings it back before you forget it. My co-founder and I built and run it together.
 
 **What I built**
@@ -123,43 +139,51 @@ VocTap is a Chrome extension with a learner dashboard. Tap any word or phrase in
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/01-landing-ar.jpg"><img src="assets/projects/voctap/01-landing-ar.jpg" alt="Landing (Arabic)"></a><br><sub>Landing (Arabic)</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/11-extension-youtube-lookup.jpg"><img src="assets/projects/voctap/11-extension-youtube-lookup.jpg" alt="Extension youtube lookup"></a><br><sub>Extension youtube lookup</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/12-extension-webpage-lookup.jpg"><img src="assets/projects/voctap/12-extension-webpage-lookup.jpg" alt="Extension webpage lookup"></a><br><sub>Extension webpage lookup</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/21-lookup-context.jpg"><img src="assets/projects/voctap/21-lookup-context.jpg" alt="Lookup context"></a><br><sub>Lookup context</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/24-lookup-phrase-context.jpg"><img src="assets/projects/voctap/24-lookup-phrase-context.jpg" alt="Lookup phrase context"></a><br><sub>Lookup phrase context</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/23-lookup-images.jpg"><img src="assets/projects/voctap/23-lookup-images.jpg" alt="Lookup images"></a><br><sub>Lookup images</sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/01-landing-ar.jpg"><img src="assets/projects/voctap/01-landing-ar.jpg" alt="Landing (Arabic)"></a><br><sub>Landing (Arabic)</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/14-dashboard-progress.jpg"><img src="assets/projects/voctap/14-dashboard-progress.jpg" alt="Dashboard progress"></a><br><sub>Dashboard progress</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/15-dictionary-study-mode.jpg"><img src="assets/projects/voctap/15-dictionary-study-mode.jpg" alt="Dictionary study mode"></a><br><sub>Dictionary study mode</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/04-pricing.jpg"><img src="assets/projects/voctap/04-pricing.jpg" alt="Pricing"></a><br><sub>Pricing</sub></td>
 </tr>
 </table>
 
 <details>
-<summary><b>More VocTap screens (10)</b></summary>
+<summary><b>More VocTap screens (14)</b></summary>
 <br>
 
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/02-landing-en.jpg"><img src="assets/projects/voctap/02-landing-en.jpg" alt="Landing (English)"></a><br><sub>Landing (English)</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/03-difference.jpg"><img src="assets/projects/voctap/03-difference.jpg" alt="Difference"></a><br><sub>Difference</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/05-how-it-works.jpg"><img src="assets/projects/voctap/05-how-it-works.jpg" alt="How it works"></a><br><sub>How it works</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/04-pricing.jpg"><img src="assets/projects/voctap/04-pricing.jpg" alt="Pricing"></a><br><sub>Pricing</sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/05-how-it-works.jpg"><img src="assets/projects/voctap/05-how-it-works.jpg" alt="How it works"></a><br><sub>How it works</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/06-supported-platforms.jpg"><img src="assets/projects/voctap/06-supported-platforms.jpg" alt="Supported platforms"></a><br><sub>Supported platforms</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/07-learn-from-youtube.jpg"><img src="assets/projects/voctap/07-learn-from-youtube.jpg" alt="Learn from youtube"></a><br><sub>Learn from youtube</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/08-spaced-repetition.jpg"><img src="assets/projects/voctap/08-spaced-repetition.jpg" alt="Spaced repetition"></a><br><sub>Spaced repetition</sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/08-spaced-repetition.jpg"><img src="assets/projects/voctap/08-spaced-repetition.jpg" alt="Spaced repetition"></a><br><sub>Spaced repetition</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/09-landing-en-scroll.jpg"><img src="assets/projects/voctap/09-landing-en-scroll.jpg" alt="Landing (English) scroll"></a><br><sub>Landing (English) scroll</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/10-landing-en-scroll2.jpg"><img src="assets/projects/voctap/10-landing-en-scroll2.jpg" alt="Landing (English) scroll2"></a><br><sub>Landing (English) scroll2</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/11-extension-youtube-lookup.jpg"><img src="assets/projects/voctap/11-extension-youtube-lookup.jpg" alt="Extension youtube lookup"></a><br><sub>Extension youtube lookup</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/12-extension-webpage-lookup.jpg"><img src="assets/projects/voctap/12-extension-webpage-lookup.jpg" alt="Extension webpage lookup"></a><br><sub>Extension webpage lookup</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/13-practice-review-card.jpg"><img src="assets/projects/voctap/13-practice-review-card.jpg" alt="Practice review card"></a><br><sub>Practice review card</sub></td>
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/16-word-study-detail.jpg"><img src="assets/projects/voctap/16-word-study-detail.jpg" alt="Word study detail"></a><br><sub>Word study detail</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/voctap/22-lookup-definition.jpg"><img src="assets/projects/voctap/22-lookup-definition.jpg" alt="Lookup definition"></a><br><sub>Lookup definition</sub></td>
 </tr>
 </table>
 
 </details>
+
+<sub>The video is a public TED talk on YouTube. VocTap adds the subtitles, the transcript panel and the word panel on top of it.</sub>
 
 <p align="right"><a href="#top">↑ back to top</a></p>
 
@@ -170,6 +194,10 @@ VocTap is a Chrome extension with a learner dashboard. Tap any word or phrase in
 [Live demo](https://lexxi.vercel.app) · Full-Stack & AI Intern at Lexxi · source is private
 
 <a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/cover.jpg"><img src="assets/projects/lexxi/cover.jpg" alt="Lexxi — speak, and Lexxi writes the note cover"></a>
+
+### ⭐ The strongest part: every sentence can be checked
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/lexxi-review.mp4"><img src="assets/media/lexxi-review.gif" alt="A sample visit becomes a note. &quot;Show source&quot; highlights the exact words in the transcript that each section came from. Lexxi lists what the visit did not mention, the doctor adds it, the Changes tab shows the edit, and the note is marked as reviewed." width="100%"></a><br><sub>A sample visit becomes a note. "Show source" highlights the exact words in the transcript that each section came from. Lexxi lists what the visit did not mention, the doctor adds it, the Changes tab shows the edit, and the note is marked as reviewed.</sub><br><sub><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/lexxi-review.mp4"><b>▶ Watch it in full quality (MP4)</b></a></sub>
 
 Lexxi records or uploads a doctor–patient consultation in Arabic or English, transcribes it, and drafts a structured medical note from a template. The doctor then reviews, edits and approves it. Lexxi points out what the visit did not cover, such as allergies or family history, and keeps the transcript and every change beside the note. This portfolio version has a **new interface built from scratch**: Arabic and English with full RTL, light and dark themes, and layouts for phone and desktop.
 
@@ -184,31 +212,36 @@ Lexxi records or uploads a doctor–patient consultation in Arabic or English, t
 
 <table>
 <tr>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/01-home-en.jpg"><img src="assets/projects/lexxi/01-home-en.jpg" alt="Home (English)"></a><br><sub>Home (English)</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/02-note-en.jpg"><img src="assets/projects/lexxi/02-note-en.jpg" alt="Note (English)"></a><br><sub>Note (English)</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/08-home-ar-dark.jpg"><img src="assets/projects/lexxi/08-home-ar-dark.jpg" alt="Home (Arabic) dark"></a><br><sub>Home (Arabic) dark</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/02b-note-source-highlight.jpg"><img src="assets/projects/lexxi/02b-note-source-highlight.jpg" alt="Note source highlight"></a><br><sub>Note source highlight</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/02d-note-missing-info.jpg"><img src="assets/projects/lexxi/02d-note-missing-info.jpg" alt="Note missing info"></a><br><sub>Note missing info</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/02c-note-changes.jpg"><img src="assets/projects/lexxi/02c-note-changes.jpg" alt="Note changes"></a><br><sub>Note changes</sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/01-home-en.jpg"><img src="assets/projects/lexxi/01-home-en.jpg" alt="Home (English)"></a><br><sub>Home (English)</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/08-home-ar-dark.jpg"><img src="assets/projects/lexxi/08-home-ar-dark.jpg" alt="Home (Arabic) dark"></a><br><sub>Home (Arabic) dark</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/09-note-ar-dark.jpg"><img src="assets/projects/lexxi/09-note-ar-dark.jpg" alt="Note (Arabic) dark"></a><br><sub>Note (Arabic) dark</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/06-templates.jpg"><img src="assets/projects/lexxi/06-templates.jpg" alt="Templates"></a><br><sub>Templates</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/07-settings.jpg"><img src="assets/projects/lexxi/07-settings.jpg" alt="Settings"></a><br><sub>Settings</sub></td>
 </tr>
 </table>
 
-<table><tr><td align="center"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/m1-mobile-home-ar.jpg"><img src="assets/projects/lexxi/m1-mobile-home-ar.jpg" alt="Mobile · home (Arabic)" width="230"></a><br><sub>Mobile · home (Arabic)</sub></td><td align="center"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/m3-mobile-note-ar.jpg"><img src="assets/projects/lexxi/m3-mobile-note-ar.jpg" alt="Mobile · note (Arabic)" width="230"></a><br><sub>Mobile · note (Arabic)</sub></td><td align="center"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/m2-mobile-home-en.jpg"><img src="assets/projects/lexxi/m2-mobile-home-en.jpg" alt="Mobile · home (English)" width="230"></a><br><sub>Mobile · home (English)</sub></td></tr></table>
+<a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/phones.jpg"><img src="assets/projects/lexxi/phones.jpg" alt="Lexxi on mobile" width="100%"></a>
 
 <details>
-<summary><b>More Lexxi screens (5)</b></summary>
+<summary><b>More Lexxi screens (8)</b></summary>
 <br>
 
 <table>
 <tr>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/00-before-redesign.png"><img src="assets/projects/lexxi/00-before-redesign.png" alt="Before redesign"></a><br><sub>Before redesign</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/02-note-en.jpg"><img src="assets/projects/lexxi/02-note-en.jpg" alt="Note (English)"></a><br><sub>Note (English)</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/03-note-en-full.jpg"><img src="assets/projects/lexxi/03-note-en-full.jpg" alt="Note (English) full"></a><br><sub>Note (English) full</sub></td>
-<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/04-notes.jpg"><img src="assets/projects/lexxi/04-notes.jpg" alt="Notes"></a><br><sub>Notes</sub></td>
 </tr>
 <tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/04-notes.jpg"><img src="assets/projects/lexxi/04-notes.jpg" alt="Notes"></a><br><sub>Notes</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/05-patients.jpg"><img src="assets/projects/lexxi/05-patients.jpg" alt="Patients"></a><br><sub>Patients</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/06-templates.jpg"><img src="assets/projects/lexxi/06-templates.jpg" alt="Templates"></a><br><sub>Templates</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/07-settings.jpg"><img src="assets/projects/lexxi/07-settings.jpg" alt="Settings"></a><br><sub>Settings</sub></td>
 <td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/lexxi/10-templates-ar-dark.jpg"><img src="assets/projects/lexxi/10-templates-ar-dark.jpg" alt="Templates (Arabic) dark"></a><br><sub>Templates (Arabic) dark</sub></td>
 </tr>
 </table>
@@ -285,6 +318,10 @@ Client project · storefront and operations dashboard · source is private
 
 <a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/perfume-store/cover.jpg"><img src="assets/projects/perfume-store/cover.jpg" alt="Leader Perfumes — Arabic e-commerce storefront cover"></a>
 
+### ⭐ The strongest part: a fast, Arabic-first shop
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/perfumes-shop.mp4"><img src="assets/media/perfumes-shop.gif" alt="From the home page to a product, into the cart and on to the cart page." width="100%"></a><br><sub>From the home page to a product, into the cart and on to the cart page.</sub><br><sub><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/perfumes-shop.mp4"><b>▶ Watch it in full quality (MP4)</b></a></sub>
+
 An Arabic-first perfume store: browse by brand, category or collection, search across Arabic and English names, keep a wishlist, add to the cart, check out, and follow the order live. Behind it is an operations dashboard for products and variants, inventory, orders, customers, banners and analytics, with an audit trail.
 
 **What I built**
@@ -309,7 +346,7 @@ An Arabic-first perfume store: browse by brand, category or collection, search a
 </tr>
 </table>
 
-<table><tr><td align="center"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/perfume-store/m1-mobile-home.jpg"><img src="assets/projects/perfume-store/m1-mobile-home.jpg" alt="Mobile · home" width="230"></a><br><sub>Mobile · home</sub></td><td align="center"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/perfume-store/m2-mobile-product.jpg"><img src="assets/projects/perfume-store/m2-mobile-product.jpg" alt="Mobile · product" width="230"></a><br><sub>Mobile · product</sub></td><td align="center"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/perfume-store/m3-mobile-category.jpg"><img src="assets/projects/perfume-store/m3-mobile-category.jpg" alt="Mobile · category" width="230"></a><br><sub>Mobile · category</sub></td></tr></table>
+<a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/perfume-store/phones.jpg"><img src="assets/projects/perfume-store/phones.jpg" alt="Leader Perfumes on mobile" width="100%"></a>
 
 <details>
 <summary><b>More Leader Perfumes screens (6)</b></summary>
