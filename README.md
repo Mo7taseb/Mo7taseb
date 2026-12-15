@@ -298,6 +298,14 @@ Full-Stack Software Engineer · team product (also called Sanad Engine) · [sana
 
 <a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/11-remote-screen.jpg"><img src="assets/projects/manage-engine/11-remote-screen.jpg" alt="Remote screen session" width="100%"></a><br><sub>Remote screen: live view and control of a Windows laptop from the console.</sub>
 
+### 📱 The mobile app
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/me-mobile.mp4"><img src="assets/media/me-mobile.gif" alt="From a push alert to a fixed server: open the device, see live CPU, hold to confirm a service restart, watch the PowerShell output stream back, and see the CPU fall." width="100%"></a><br><sub>From a push alert to a fixed server: open the device, see live CPU, hold to confirm a service restart, watch the PowerShell output stream back, and see the CPU fall.</sub><br><sub><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/me-mobile.mp4"><b>▶ Watch it in full quality (MP4)</b></a></sub>
+
+<a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/mobile-1.jpg"><img src="assets/projects/manage-engine/mobile-1.jpg" alt="Sanad Engine mobile app: fleet overview, device live performance and a completed job" width="100%"></a>
+
+<a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/manage-engine/mobile-2.jpg"><img src="assets/projects/manage-engine/mobile-2.jpg" alt="Sanad Engine mobile app: push alerts, hold-to-confirm, approvals and the Arabic interface" width="100%"></a>
+
 A self-hosted platform that brings device discovery, agent deployment, remote access, software deployment, patching and IT workflows into one console. I work on it as part of the engineering team. It is a team product, not a solo project.
 
 **What I built**
@@ -305,8 +313,9 @@ A self-hosted platform that brings device discovery, agent deployment, remote ac
 - **Remote access:** remote shell and remote screen sessions, built from scratch.
 - **Discovery and agents:** Active Directory and network discovery with de-duplication, WinRM agent deployment, and the Windows agent's lifecycle and installer releases.
 - **Console:** dashboard and design system, role-based access control, audit logs and reporting.
+- **Mobile app:** a cross-platform Ionic app that gives administrators live device status and remote actions from their phones.
 
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright">
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"> <img src="https://img.shields.io/badge/Ionic-3880FF?style=flat-square&logo=ionic&logoColor=white" alt="Ionic"> <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright">
 
 <table>
 <tr>
@@ -350,7 +359,7 @@ A self-hosted platform that brings device discovery, agent deployment, remote ac
 
 </details>
 
-<sub>Screens from the real console running locally, with a fictional company and devices served as sample data (no customer data). The two "anonymized" screens are from an earlier development preview.</sub>
+<sub>Screens from the real console running locally, with a fictional company and devices served as sample data (no customer data). The two "anonymized" screens are from an earlier development preview. The mobile screens and clip are illustrative recreations in the console's own design (colours, fonts, icons and wording) with the same fictional company.</sub>
 
 <p align="right"><a href="#top">↑ back to top</a></p>
 
