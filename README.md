@@ -1,5 +1,5 @@
 <a id="top"></a>
-<p align="center"><img src="assets/profile-hero.svg" alt="Momen Almohtaseb — full-stack software engineer. Selected builds: ACT ODR, VocTap, Lexxi, Manage Engine, Techno ERP, Leader Perfumes, Sanad" width="1100"></p>
+<p align="center"><img src="assets/profile-hero.svg" alt="Momen Almohtaseb — full-stack software engineer. Selected builds: ACT ODR, VocTap, Lexxi, Manage Engine, Techno ERP, Leader Perfumes, Sanad, Sight" width="1100"></p>
 
 <p align="center">
   <a href="https://solstudio.me"><img src="https://img.shields.io/badge/Portfolio-solstudio.me-111?style=for-the-badge" alt="Portfolio"></a>
@@ -7,7 +7,7 @@
   <a href="mailto:mmuhtsb@gmail.com"><img src="https://img.shields.io/badge/Email-mmuhtsb%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-I build web products end to end: the interface people use, the API and database behind it, and the tests and deployment that keep it running. Most of my work is bilingual (Arabic RTL and English) and goes to real users. The seven projects below are in production, in a live demo, or built for a client or team. Their source code is private, so this page shows screenshots and explains what I built.
+I build web products end to end: the interface people use, the API and database behind it, and the tests and deployment that keep it running. Most of my work is bilingual (Arabic RTL and English) and goes to real users. The eight projects below are in production, in a live demo, or built for a client or team. Their source code is private, so this page shows screenshots and explains what I built.
 
 <table>
 <tr>
@@ -22,7 +22,7 @@ I build web products end to end: the interface people use, the API and database 
 </tr>
 <tr>
 <td width="33%" valign="top"><a href="#sanad"><img src="assets/projects/sanad/cover.jpg" alt="Sanad"></a><br><b>07 · Sanad</b><br><sub>Windows desktop software for gold and jewelry shops, in Arabic</sub></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a href="#sight"><img src="assets/projects/sight/cover.jpg" alt="Sight"></a><br><b>08 · Sight</b><br><sub>A voice-first Android assistant for blind and low-vision people</sub></td>
 <td width="33%" valign="top"></td>
 </tr>
 </table>
@@ -528,10 +528,62 @@ An Arabic desktop system for gold and jewelry shops. Every sale, purchase and pa
 
 <p align="right"><a href="#top">↑ back to top</a></p>
 
+<a id="sight"></a>
+
+## Sight — point the camera, hear the world
+
+Graduation project · built with a team of three · Android app source is private · [Project page](https://mo7taseb.github.io/Sight/)
+
+<a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sight/cover.jpg"><img src="assets/projects/sight/cover.jpg" alt="Sight — point the camera, hear the world cover"></a>
+
+### ⭐ The strongest part: five things it does, hands-free
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/sight-demo.mp4"><img src="assets/media/sight-demo.gif" alt="A real screen recording from the app (Arabic interface): a voice command, reading a printed page, describing the scene, recognising banknotes, and walking through a room." width="100%"></a><br><sub>A real screen recording from the app (Arabic interface): a voice command, reading a printed page, describing the scene, recognising banknotes, and walking through a room.</sub><br><sub><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/media/sight-demo.mp4"><b>▶ Watch it in full quality (MP4)</b></a></sub>
+
+<a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sight/sight-1.jpg"><img src="assets/projects/sight/sight-1.jpg" alt="Sight reads printed text and describes the scene" width="100%"></a>
+<a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sight/sight-2.jpg"><img src="assets/projects/sight/sight-2.jpg" alt="Sight home, banknote recognition, navigation and people screens" width="100%"></a>
+
+Sight is a voice-first Android assistant for blind and low-vision people. Point the phone, or a small camera clipped onto any pair of glasses, and Sight reads text aloud, describes the scene, recognises banknotes and faces, and warns about obstacles. The whole app can be run by voice. Core features run on the device and keep working offline; an online AI layer adds richer descriptions and follow-up questions. It was tested with about 30 blind and low-vision people, including children.
+
+**What I built**
+
+- **Reading:** text recognition (OCR) that reads printed pages aloud in Arabic or English, with playback speed, text size and saving.
+- **Money:** a currency-recognition model that names several banknotes in one frame.
+- **Seeing:** scene description, on the device and through online AI, and "Ask about image" with follow-up questions.
+- **Getting around:** offline navigation that describes the room ahead.
+- **Control and safety:** voice commands for the whole app, and an SOS that sends a photo to a trusted contact.
+
+<img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"> <img src="https://img.shields.io/badge/CameraX-3DDC84?style=flat-square&logo=android&logoColor=white" alt="CameraX"> <img src="https://img.shields.io/badge/TensorFlow%20Lite-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow Lite"> <img src="https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=mediapipe&logoColor=white" alt="MediaPipe"> <img src="https://img.shields.io/badge/Tesseract%20OCR-3C3C3C?style=flat-square" alt="Tesseract OCR"> <img src="https://img.shields.io/badge/Room%20%2B%20SQLCipher-3DDC84?style=flat-square&logo=sqlite&logoColor=white" alt="Room + SQLCipher"> <img src="https://img.shields.io/badge/Gemini%20API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini API">
+
+<details>
+<summary><b>More Sight screens (7)</b></summary>
+<br>
+
+<table>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sight/01-voice-home.jpg"><img src="assets/projects/sight/01-voice-home.jpg" alt="Voice home"></a><br><sub>Voice home</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sight/02-read-text-camera.jpg"><img src="assets/projects/sight/02-read-text-camera.jpg" alt="Read text camera"></a><br><sub>Read text camera</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sight/03-extracted-text.jpg"><img src="assets/projects/sight/03-extracted-text.jpg" alt="Extracted text"></a><br><sub>Extracted text</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sight/04-scene-description.jpg"><img src="assets/projects/sight/04-scene-description.jpg" alt="Scene description"></a><br><sub>Scene description</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sight/05-banknote-recognition.jpg"><img src="assets/projects/sight/05-banknote-recognition.jpg" alt="Banknote recognition"></a><br><sub>Banknote recognition</sub></td>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sight/06-navigation-warning.jpg"><img src="assets/projects/sight/06-navigation-warning.jpg" alt="Navigation warning"></a><br><sub>Navigation warning</sub></td>
+</tr>
+<tr>
+<td width="33%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/projects/sight/07-people-and-faces.jpg"><img src="assets/projects/sight/07-people-and-faces.jpg" alt="People and faces"></a><br><sub>People and faces</sub></td>
+</tr>
+</table>
+
+</details>
+
+<sub>The clip is a real screen recording from the app, sped up in places and shown in a phone frame. The phone images are real app screenshots; only the phone status bar was replaced. The "What I built" list covers my own parts; face recognition and obstacle detection were built by teammates.</sub>
+
+<p align="right"><a href="#top">↑ back to top</a></p>
+
 ## More work
 
 - **[Learning management system](https://github.com/Mo7taseb/LMS):** a React/TypeScript course platform with role-based routes, assessments and progress tracking. [Live demo](https://lms-omega-gray.vercel.app).
-- **[Sight](https://github.com/Mo7taseb/Sight):** a voice-first Android assistant for blind and visually impaired people, built as a team. I worked on text recognition, currency recognition, scene description and the voice commands.
 
 ## Toolbox
 
