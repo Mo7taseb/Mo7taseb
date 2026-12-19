@@ -581,10 +581,6 @@ Sight is a voice-first Android assistant for blind and low-vision people. Point 
 
 <p align="right"><a href="#top">↑ back to top</a></p>
 
-## More work
-
-- **[Learning management system](https://github.com/Mo7taseb/LMS):** a React/TypeScript course platform with role-based routes, assessments and progress tracking. [Live demo](https://lms-omega-gray.vercel.app).
-
 ## Toolbox
 
 <p>
