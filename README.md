@@ -581,6 +581,56 @@ Sight is a voice-first Android assistant for blind and low-vision people. Point 
 
 <p align="right"><a href="#top">↑ back to top</a></p>
 
+## More work
+
+<a id="websites"></a>
+
+### 🌐 Websites and landing pages
+
+<a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/more/websites/cover.jpg"><img src="assets/more/websites/cover.jpg" alt="Eight Arabic-first demo websites on laptops" width="100%"></a>
+
+Eight demo sites I built with Claude Code as examples for IN²A Systems' "Build projects with AI" course ads. Each one has its own brand, Arabic RTL layout, scroll animations and a working interaction (a booking, a cart, a QR order, a reminder), and each works on a phone.
+
+<table>
+<tr><td width="50%" valign="top"><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/more/websites/ibtisama-scroll.gif"><img src="assets/more/websites/ibtisama-scroll.gif" alt="Ibtisama website scrolling on a laptop" width="100%"></a><br><b>Ibtisama</b><br><sub>Dental clinic: services that open up, and online booking with a confirmation</sub></td><td width="50%" valign="top"><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/more/websites/sukkara-scroll.gif"><img src="assets/more/websites/sukkara-scroll.gif" alt="Sukkara website scrolling on a laptop" width="100%"></a><br><b>Sukkara</b><br><sub>Home sweets shop: products into the cart, and an Eid box you size yourself</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/more/websites/masar-scroll.gif"><img src="assets/more/websites/masar-scroll.gif" alt="Masar Motors website scrolling on a laptop" width="100%"></a><br><b>Masar Motors</b><br><sub>Car dealership: a sideways-scrolling showroom and a test-drive booking</sub></td><td width="50%" valign="top"><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/more/websites/layan-scroll.gif"><img src="assets/more/websites/layan-scroll.gif" alt="Layan Haddad website scrolling on a laptop" width="100%"></a><br><b>Layan Haddad</b><br><sub>Interior designer portfolio: an arch that flips between projects</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/more/websites/habba-scroll.gif"><img src="assets/more/websites/habba-scroll.gif" alt="Habba website scrolling on a laptop" width="100%"></a><br><b>Habba</b><br><sub>Specialty coffee: a QR menu where table 7 builds an order</sub></td><td width="50%" valign="top"><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/more/websites/kheet-scroll.gif"><img src="assets/more/websites/kheet-scroll.gif" alt="Kheet website scrolling on a laptop" width="100%"></a><br><b>Kheet</b><br><sub>Modest fashion: a thread that draws itself, a lookbook and a fabric magnifier</sub></td></tr>
+<tr><td width="50%" valign="top"><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/more/websites/nabd-scroll.gif"><img src="assets/more/websites/nabd-scroll.gif" alt="Nabd website scrolling on a laptop" width="100%"></a><br><b>Nabd</b><br><sub>Women's fitness coach: a heartbeat line and a session-booking app</sub></td><td width="50%" valign="top"><a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/more/websites/dawak-scroll.gif"><img src="assets/more/websites/dawak-scroll.gif" alt="Dawak website scrolling on a laptop" width="100%"></a><br><b>Dawak</b><br><sub>Pharmacy: dose reminders and a live delivery tracker</sub></td></tr>
+</table>
+
+**On a phone**
+
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/more/websites/mobile-1.gif"><img src="assets/more/websites/mobile-1.gif" alt="Ibtisama, Sukkara, Masar Motors and Layan Haddad scrolling on phones" width="100%"></a>
+<a href="https://github.com/Mo7taseb/Mo7taseb/blob/main/assets/more/websites/mobile-2.gif"><img src="assets/more/websites/mobile-2.gif" alt="Habba, Kheet, Nabd and Dawak scrolling on phones" width="100%"></a>
+
+<details>
+<summary><b>Each site in sections (8)</b></summary>
+<br>
+
+<table>
+<tr><td width="25%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/more/websites/ibtisama-cascade-dark.jpg"><img src="assets/more/websites/ibtisama-cascade-dark.jpg" alt="Ibtisama sections and phone view"></a><br><sub>Ibtisama</sub></td><td width="25%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/more/websites/sukkara-cascade-dark.jpg"><img src="assets/more/websites/sukkara-cascade-dark.jpg" alt="Sukkara sections and phone view"></a><br><sub>Sukkara</sub></td><td width="25%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/more/websites/masar-cascade-dark.jpg"><img src="assets/more/websites/masar-cascade-dark.jpg" alt="Masar Motors sections and phone view"></a><br><sub>Masar Motors</sub></td><td width="25%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/more/websites/layan-cascade-dark.jpg"><img src="assets/more/websites/layan-cascade-dark.jpg" alt="Layan Haddad sections and phone view"></a><br><sub>Layan Haddad</sub></td></tr>
+<tr><td width="25%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/more/websites/habba-cascade-dark.jpg"><img src="assets/more/websites/habba-cascade-dark.jpg" alt="Habba sections and phone view"></a><br><sub>Habba</sub></td><td width="25%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/more/websites/kheet-cascade-dark.jpg"><img src="assets/more/websites/kheet-cascade-dark.jpg" alt="Kheet sections and phone view"></a><br><sub>Kheet</sub></td><td width="25%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/more/websites/nabd-cascade-dark.jpg"><img src="assets/more/websites/nabd-cascade-dark.jpg" alt="Nabd sections and phone view"></a><br><sub>Nabd</sub></td><td width="25%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/more/websites/dawak-cascade-dark.jpg"><img src="assets/more/websites/dawak-cascade-dark.jpg" alt="Dawak sections and phone view"></a><br><sub>Dawak</sub></td></tr>
+</table>
+
+</details>
+
+<sub>Every business, name, price and phone number here is fictional. Product and people photos were generated with AI; all Arabic text is real HTML.</sub>
+
+<a id="ai-office"></a>
+
+### 🤖 An AI team in a 3D office
+
+<a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/more/ai-office/office-1.jpg"><img src="assets/more/ai-office/office-1.jpg" alt="A 3D office with six AI employees at their desks" width="100%"></a>
+
+<table><tr>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/more/ai-office/office-2.jpg"><img src="assets/more/ai-office/office-2.jpg" alt="The web developer agent's card with work waiting for approval"></a><br><sub>Open an employee: their task, the work they handed in, and Approve / Notes / Reject</sub></td>
+<td width="50%" valign="top"><a href="https://raw.githubusercontent.com/Mo7taseb/Mo7taseb/main/assets/more/ai-office/office-3.jpg"><img src="assets/more/ai-office/office-3.jpg" alt="The office at night"></a><br><sub>Night mode</sub></td>
+</tr></table>
+
+A marketing team made of six Claude Code agents, each with a role: chief of staff, content, social media, sales, market research and web. I give one a task from the office; a small Node server runs that agent, shows its steps live, and nothing goes out until I approve it. Built for IN²A Systems.
+
+<p align="right"><a href="#top">↑ back to top</a></p>
+
 ## Toolbox
 
 <p>
