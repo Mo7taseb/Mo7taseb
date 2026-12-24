@@ -23,7 +23,7 @@ I build web products end to end: the interface people use, the API and database 
 <tr>
 <td width="33%" valign="top"><a href="#sanad"><img src="assets/projects/sanad/cover.jpg" alt="Sanad"></a><br><b>07 · Sanad</b><br><sub>Windows desktop software for gold and jewelry shops, in Arabic</sub></td>
 <td width="33%" valign="top"><a href="#sight"><img src="assets/projects/sight/cover.jpg" alt="Sight"></a><br><b>08 · Sight</b><br><sub>A voice-first Android assistant for blind and low-vision people</sub></td>
-<td width="33%" valign="top"></td>
+<td width="33%" valign="top"><a href="#more-work"><img src="assets/more/cover.jpg" alt="More work: demo websites on desktop and mobile"></a><br><b>More work</b><br><sub>Eight Arabic-first demo websites and an AI team in a 3D office</sub></td>
 </tr>
 </table>
 
